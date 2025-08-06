@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration form</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="Fn">First Name</label></td>
+            <td>
+              <input type="text" placeholder="EX:-Abhi" name="fn" required />
+              <p>Enter your Name</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Ln">Surname</label></td>
+            <td>
+              <input type="text" placeholder="Ex:- n" name="ln" optional />
+              <p>Enter your surname</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mobile no">Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                placeholder="Ex:-123-456-7890"
+                name="phno"
+                required
+              />
+              <p>Enter your mobile no</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input
+                type="email"
+                placeholder="Ex:-abhi@gmail.com"
+                name="email"
+                required
+              />
+              <p>Enter your email</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input
+                type="password"
+                placeholder="min 8 Characters"
+                name="pswd"
+                required
+              />
+              <p>Enter your password</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pasword">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                placeholder="min 8 Characters"
+                name="pswd"
+                required
+              />
+              <p>Enter your password again</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" name="dob" /></td>
+          </tr>
+          <tr>
+            <td><label for="age">AGE</label></td>
+            <td>
+              <input type="number" name="age" />
+              <p>Enter your age</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <input type="radio" value=" Male" name="gender" />Male
+              <input type="radio" value="Female" name="gender" />Female
+              <input type="radio" value=" Others" name="gender" />Others
+            </td>
+          </tr>
+          <tr>
+            <td><label for="country">Select Country</label></td>
+            <td>
+              <select name="Select Country">
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="Uk">UK</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pic">Upload Picture</label></td>
+            <td><input type="file" /></td>
+          </tr>
+          <tr>
+            <td><input type="reset" /></td>
+          </tr>
+        </table>
+      </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <td><label for="course">Select Course</label></td>
+          <tr>
+            <td>
+              <select name="select couse">
+                <option value="java">Java Full Stack</option>
+                <option value="python">Python Full Stack</option>
+                <option value="mern stack">Mern Stack</option>
+                <option value="data science">Data Science</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mode">Delivery Mode</label></td>
+            <td>
+              <input type="radio" value="Online" name="Delivery mode" />Online
+              <input type="radio" value="Online" name="Delivery mode" />Offline
+            </td>
+          </tr>
+          <tr>
+            <td><label for="institute name">INSTITUTE NAME</label></td>
+            <td><input type="text" value="TAP ACADEMY" readonly /></td>
+          </tr>
+        </table>
+        <label for="comments">Comments</label><br />
+        <textarea rows="5" cols="30"></textarea> <br />
+      </fieldset>
+      <br />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
